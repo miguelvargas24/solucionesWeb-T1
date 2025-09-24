@@ -1,16 +1,35 @@
-# T1Strategy
+# Strategy Pattern - Sistema de Autenticación
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.2.
+Este proyecto demuestra la implementación del **Patrón de Diseño Strategy** utilizando Java.
 
-## Development server
+## 🚀 Aplicación Principal (Java)
 
-To start a local development server, run:
+La aplicación principal está implementada en Java y se encuentra en la carpeta `src/java/strategy/`.
+
+### Ejecutar la aplicación Java:
+
+```bash
+# Opción 1: Usar el script automatizado
+ejecutar.bat
+
+# Opción 2: Compilar y ejecutar manualmente
+javac -d . src/java/strategy/*.java
+java strategy.DemostracionStrategy
+```
+
+## 🅰️ Aplicación Angular (Opcional)
+
+This project was also generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.2 for future web interface development.
+
+### Development server
+
+To start the Angular development server, run:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Once the server is running, open your browser and navigate to `http://localhost:4200/`.
 
 ## Code scaffolding
 
